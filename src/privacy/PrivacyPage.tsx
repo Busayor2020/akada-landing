@@ -1,5 +1,5 @@
 import { Logo } from '../components/Logo.tsx'
-import { COMPANY_NAME, PRIVACY_EMAIL, WHATSAPP_URL } from '../config.ts'
+import { COMPANY_NAME, EMAIL_ADDRESS, WHATSAPP_URL } from '../config.ts'
 import './PrivacyPage.css'
 
 const LAST_UPDATED = '13 October 2026'
@@ -39,7 +39,7 @@ export default function PrivacyPage() {
           <p>
             {COMPANY_NAME} runs Akada, an offline learning management system for Nigerian schools,
             and this website. We are responsible for the information described here. You can reach
-            us at {PRIVACY_EMAIL}.
+            us at <a href={`mailto:${EMAIL_ADDRESS}`}>{EMAIL_ADDRESS}</a>.
           </p>
         </section>
 
@@ -141,7 +141,7 @@ export default function PrivacyPage() {
         <section aria-labelledby="delete">
           <h2 id="delete">How to ask us to delete your information</h2>
           <p>
-            Email {PRIVACY_EMAIL} with the subject &ldquo;Delete my data&rdquo;, or send the same
+            Email <a href={`mailto:${EMAIL_ADDRESS}`}>{EMAIL_ADDRESS}</a> with the subject &ldquo;Delete my data&rdquo;, or send the same
             message to us on <a href={WHATSAPP_URL}>WhatsApp</a>. Tell us the name and phone number
             you used on the form so we can find your request. We may ask you to confirm who you
             are.
