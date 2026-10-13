@@ -1,0 +1,146 @@
+.realities {
+  background: var(--ink);
+  color: var(--surface);
+}
+
+.realities__bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 22px;
+  margin-bottom: 16px;
+}
+
+.realities__bars span {
+  width: 6px;
+  border: 1.5px solid var(--signal);
+  border-radius: 2px;
+}
+
+.realities__bars span:nth-child(1) {
+  height: 8px;
+}
+
+.realities__bars span:nth-child(2) {
+  height: 13px;
+}
+
+.realities__bars span:nth-child(3) {
+  height: 18px;
+}
+
+.realities__bars span:nth-child(4) {
+  height: 22px;
+  background: var(--signal);
+}
+
+.realities__intro {
+  margin-top: 12px;
+  color: var(--on-dark-muted);
+}
+
+.realities__grid {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.reality {
+  display: flex;
+  gap: 14px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line-dark);
+}
+
+.reality__icon {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1.5px solid var(--signal);
+  border-radius: var(--radius-md);
+  color: var(--signal);
+}
+
+.reality h3 {
+  margin: 2px 0 4px;
+  font-size: 18px;
+  color: var(--surface);
+}
+
+.reality p {
+  font-size: var(--fs-card);
+  color: var(--on-dark-muted);
+}
+
+@media (min-width: 1024px) {
+  .realities__head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  .realities__bars {
+    gap: 5px;
+    height: 26px;
+    margin-bottom: 20px;
+  }
+
+  .realities__bars span {
+    width: 7px;
+  }
+
+  .realities__bars span:nth-child(1) {
+    height: 9px;
+  }
+
+  .realities__bars span:nth-child(2) {
+    height: 15px;
+  }
+
+  .realities__bars span:nth-child(3) {
+    height: 21px;
+  }
+
+  .realities__bars span:nth-child(4) {
+    height: 26px;
+  }
+
+  .realities__intro {
+    max-width: 30em;
+    margin-top: 0;
+  }
+
+  .realities__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 32px;
+    margin-top: 48px;
+  }
+
+  .reality {
+    display: block;
+    padding-top: 24px;
+    border-top: 2px solid var(--signal);
+  }
+
+  .reality__icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .reality__icon svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .reality h3 {
+    margin: 18px 0 8px;
+    font-size: 21px;
+  }
+}

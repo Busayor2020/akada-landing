@@ -1,0 +1,53 @@
+.levels {
+  background: var(--chalk-soft);
+}
+
+.levels__tabs {
+  margin-top: 24px;
+}
+
+.levels__panel {
+  margin-top: 24px;
+}
+
+.levels__intro {
+  margin-bottom: 14px;
+  font-weight: 700;
+}
+
+@media (min-width: 1024px) {
+  .levels__head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  .levels__head h2 {
+    max-width: 18ch;
+  }
+
+  .levels__tabs {
+    min-width: 340px;
+    margin-top: 0;
+  }
+
+  .levels__panel {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 48px;
+    margin-top: 40px;
+  }
+
+  .levels__copy {
+    flex: 1 1 380px;
+    min-width: 0;
+  }
+
+  .levels__intro {
+    margin-bottom: 18px;
+    font-size: 20px;
+  }
+}

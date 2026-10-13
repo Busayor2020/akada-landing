@@ -1,0 +1,57 @@
+.pilot__lead {
+  margin-top: 12px;
+  color: var(--ink-soft);
+}
+
+.pilot__list {
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.pilot__art {
+  width: 100%;
+  height: auto;
+  margin-top: 24px;
+}
+
+.pilot__talk {
+  margin-top: 20px;
+  color: var(--ink-soft);
+}
+
+.pilot__talk a {
+  font-weight: 700;
+}
+
+@media (min-width: 640px) {
+  .pilot__art {
+    max-width: 440px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .pilot__inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 56px;
+  }
+
+  .pilot__copy {
+    flex: 1 1 420px;
+    min-width: 0;
+  }
+
+  .pilot__lead {
+    margin-top: 16px;
+  }
+
+  .pilot__list {
+    gap: 12px;
+    margin-top: 24px;
+  }
+
+  .pilot__art {
+    margin-top: 32px;
+  }
+}

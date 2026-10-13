@@ -1,0 +1,58 @@
+.problem {
+  background: var(--surface);
+  border-block: 1px solid var(--line);
+}
+
+.problem__grid {
+  display: grid;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.problem__card {
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--paper);
+}
+
+.problem__card h3 {
+  margin: 14px 0 6px;
+}
+
+.problem__card p {
+  color: var(--ink-soft);
+}
+
+@media (min-width: 640px) {
+  .problem__grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .problem__inner {
+    padding-block: 88px;
+  }
+
+  .problem__heading {
+    max-width: 22ch;
+  }
+
+  .problem__intro {
+    max-width: 40em;
+  }
+
+  .problem__grid {
+    gap: 24px;
+    margin-top: 40px;
+  }
+
+  .problem__card {
+    padding: 28px;
+  }
+
+  .problem__card h3 {
+    margin: 18px 0 8px;
+  }
+}
