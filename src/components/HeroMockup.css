@@ -1,0 +1,358 @@
+.hero-visual {
+  position: relative;
+  max-width: 440px;
+  height: 392px;
+  margin: 32px auto 0;
+}
+
+.hero-visual__backdrop {
+  position: absolute;
+  top: 40px;
+  right: -20px;
+  bottom: -8px;
+  left: -20px;
+  border-radius: 28px 28px 0 0;
+  background: var(--chalk-soft);
+}
+
+.hero-visual__bars {
+  position: absolute;
+  right: 28px;
+  bottom: 24px;
+  display: flex;
+  align-items: flex-end;
+  gap: 5px;
+}
+
+.hero-visual__bars span {
+  width: 8px;
+  border: 1.5px solid var(--chalk);
+  border-radius: 2px;
+}
+
+.hero-visual__bars span:nth-child(1) {
+  height: 10px;
+}
+
+.hero-visual__bars span:nth-child(2) {
+  height: 16px;
+}
+
+.hero-visual__bars span:nth-child(3) {
+  height: 22px;
+}
+
+.hero-visual__bars span:nth-child(4) {
+  height: 28px;
+}
+
+/* Laptop */
+.laptop {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 286px;
+}
+
+.laptop__frame {
+  padding: 8px;
+  border-radius: 12px 12px 0 0;
+  background: var(--ink);
+}
+
+.laptop__screen {
+  padding: 10px;
+  border-radius: 4px;
+  background: var(--surface);
+  font-size: 10px;
+  line-height: 1.35;
+}
+
+.laptop__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.laptop__title {
+  font-size: 11px;
+}
+
+.laptop__term,
+.laptop__student {
+  color: var(--muted);
+}
+
+.laptop__student {
+  margin-bottom: 6px;
+}
+
+.laptop__row {
+  display: flex;
+  justify-content: space-between;
+  padding: 3px 0;
+  border-top: 1px solid var(--line);
+}
+
+.laptop__summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 6px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: var(--chalk-soft);
+}
+
+.laptop__summary strong {
+  color: var(--chalk);
+}
+
+.laptop__base {
+  height: 10px;
+  margin: 0 -16px;
+  border-radius: 0 0 10px 10px;
+  background: #cfc8ba;
+}
+
+/* Phone */
+.phone {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 176px;
+  height: 340px;
+  padding: 7px;
+  border-radius: 28px;
+  background: var(--ink);
+  box-shadow: var(--shadow-device);
+}
+
+.phone__screen {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  height: 100%;
+  padding: 12px 10px;
+  border-radius: 22px;
+  background: var(--surface);
+  font-size: 11px;
+  line-height: 1.35;
+}
+
+.phone__status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.phone__signals {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.phone__bars {
+  color: var(--muted);
+}
+
+.phone__wifi {
+  width: 14px;
+  height: 12px;
+  color: var(--chalk);
+}
+
+.phone__hub {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--chalk-soft);
+  color: var(--chalk);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.phone__hub-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--chalk);
+}
+
+.phone__meta,
+.phone__time {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.phone__question {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.phone__options {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.phone__option {
+  padding: 5px 8px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.phone__option--picked {
+  border: 1.5px solid var(--chalk);
+  background: var(--chalk-soft);
+  font-weight: 700;
+}
+
+.phone__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+}
+
+.phone__next {
+  padding: 4px 12px;
+  border-radius: 6px;
+  background: var(--chalk);
+  color: var(--surface);
+  font-weight: 700;
+}
+
+@media (min-width: 1024px) {
+  .hero-visual {
+    flex: 1 1 520px;
+    min-width: 0;
+    max-width: 600px;
+    height: 500px;
+    margin: 0;
+  }
+
+  .hero-visual__backdrop {
+    inset: 36px 0 0 24px;
+    border-radius: 32px;
+  }
+
+  .laptop {
+    right: 20px;
+    width: 420px;
+    max-width: 80%;
+  }
+
+  .laptop__frame {
+    padding: 10px;
+    border-radius: 14px 14px 0 0;
+  }
+
+  .laptop__screen {
+    padding: 16px;
+    border-radius: 5px;
+    font-size: 13px;
+    line-height: 1.4;
+  }
+
+  .laptop__title {
+    font-family: var(--font-display);
+    font-size: 17px;
+  }
+
+  .laptop__term,
+  .laptop__student {
+    font-size: 12px;
+  }
+
+  .laptop__student {
+    margin: 2px 0 10px;
+  }
+
+  .laptop__row {
+    padding: 5px 0;
+  }
+
+  .laptop__summary {
+    margin-top: 10px;
+    padding: 8px 10px;
+    border-radius: 8px;
+  }
+
+  .laptop__base {
+    height: 14px;
+    margin: 0 -24px;
+    border-radius: 0 0 14px 14px;
+  }
+
+  .phone {
+    width: 214px;
+    height: 420px;
+    padding: 8px;
+    border-radius: 34px;
+  }
+
+  .phone__screen {
+    gap: 10px;
+    padding: 16px 13px;
+    border-radius: 27px;
+    font-size: 13px;
+  }
+
+  .phone__status {
+    font-size: 11px;
+  }
+
+  .phone__signals {
+    gap: 6px;
+  }
+
+  .phone__bars {
+    width: 18px;
+    height: 13px;
+  }
+
+  .phone__wifi {
+    width: 16px;
+    height: 13px;
+  }
+
+  .phone__hub {
+    gap: 6px;
+    padding: 5px 10px;
+    font-size: 11.5px;
+  }
+
+  .phone__hub-dot {
+    width: 7px;
+    height: 7px;
+  }
+
+  .phone__meta,
+  .phone__time {
+    font-size: 11.5px;
+  }
+
+  .phone__question {
+    font-size: 15px;
+  }
+
+  .phone__options {
+    gap: 6px;
+  }
+
+  .phone__option {
+    padding: 7px 10px;
+    border-radius: 9px;
+  }
+
+  .phone__next {
+    padding: 6px 14px;
+    border-radius: 7px;
+  }
+}

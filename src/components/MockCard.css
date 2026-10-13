@@ -1,0 +1,160 @@
+/* Sample report card and result sheet in the Levels section */
+
+.mock-card {
+  margin-top: 24px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-card);
+}
+
+.mock-card__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.mock-card__title {
+  font-family: var(--font-display);
+  font-size: 18px;
+}
+
+.mock-card__meta {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.mock-card__sub {
+  margin: 2px 0 12px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.mock-card__scroll {
+  overflow-x: auto;
+}
+
+.mock-table {
+  width: 100%;
+  min-width: 300px;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.mock-table th,
+.mock-table td {
+  padding: 6px 4px;
+}
+
+.mock-table th {
+  font-weight: 500;
+  color: var(--muted);
+  text-align: left;
+}
+
+.mock-table tbody tr {
+  border-top: 1px solid var(--line);
+}
+
+.mock-table .mock-table__num {
+  text-align: right;
+}
+
+.mock-table__strong {
+  font-weight: 700;
+}
+
+.mock-card__stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.mock-stat {
+  padding: 10px;
+  border-radius: var(--radius-sm);
+  background: var(--paper);
+}
+
+.mock-stat__label {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.mock-stat__value {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.mock-stat--highlight {
+  border-top: 3px solid var(--signal);
+  background: var(--chalk-soft);
+}
+
+.mock-stat--highlight .mock-stat__label {
+  color: var(--ink-soft);
+}
+
+.mock-stat--highlight .mock-stat__value {
+  color: var(--chalk);
+}
+
+.mock-stat__remark {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+@media (min-width: 1024px) {
+  .mock-card {
+    flex: 1 1 520px;
+    min-width: 0;
+    margin-top: 0;
+    padding: 28px;
+    border-radius: 20px;
+  }
+
+  .mock-card__title {
+    font-size: 22px;
+  }
+
+  .mock-card__meta {
+    font-size: 14px;
+  }
+
+  .mock-card__sub {
+    margin: 2px 0 16px;
+    font-size: 15px;
+  }
+
+  .mock-table {
+    min-width: 420px;
+    font-size: 15px;
+  }
+
+  .mock-table th,
+  .mock-table td {
+    padding: 8px 6px;
+  }
+
+  .mock-card__stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    margin-top: 16px;
+  }
+
+  .mock-stat {
+    padding: 12px;
+    border-radius: var(--radius-md);
+  }
+
+  .mock-stat__label {
+    font-size: 13px;
+  }
+
+  .mock-stat__value {
+    font-size: 22px;
+  }
+}

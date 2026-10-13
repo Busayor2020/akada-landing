@@ -18,10 +18,17 @@
   line-height: 1;
 }
 
-.logo--lg {
-  gap: 9px;
-}
+@media (min-width: 1024px) {
+  .logo {
+    gap: 9px;
+  }
 
-.logo--lg .logo__word {
-  font-size: 26px;
+  .logo__mark {
+    width: 32px;
+    height: 32px;
+  }
+
+  .logo__word {
+    font-size: 26px;
+  }
 }

@@ -1,0 +1,231 @@
+.hub-diagram {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 32px 0 0;
+  padding: 20px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xl);
+  background: var(--surface);
+}
+
+/* Mobile: cloud on top, dotted line down to the hub. Desktop: hub, dotted line, cloud in a row. */
+.hub-diagram__top {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+}
+
+.hub-diagram__hub {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: var(--ink);
+  color: var(--surface);
+}
+
+.hub-diagram__name {
+  font-weight: 700;
+}
+
+.hub-diagram__place {
+  font-size: 13px;
+  color: var(--on-dark-muted);
+}
+
+.hub-diagram__link {
+  align-self: flex-end;
+  width: 0;
+  height: 18px;
+  margin-right: 70px;
+  border-left: 2px dotted var(--line-dashed);
+}
+
+.hub-diagram__cloud {
+  align-self: flex-end;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border: 1.5px dashed var(--line-dashed);
+  border-radius: 12px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.hub-diagram__line {
+  width: 0;
+  border-left: 2px solid var(--chalk);
+}
+
+.hub-diagram__line--top {
+  height: 22px;
+}
+
+.hub-diagram__line--bottom {
+  height: 16px;
+}
+
+.hub-diagram__wifi {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--chalk-soft);
+  color: var(--chalk);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.hub-diagram__bracket {
+  width: 68%;
+  height: 14px;
+  border: 2px solid var(--chalk);
+  border-bottom: 0;
+  border-radius: 8px 8px 0 0;
+}
+
+.hub-diagram__devices {
+  align-self: stretch;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.hub-diagram__device {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 10px 4px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  text-align: center;
+}
+
+.hub-diagram__device svg {
+  color: var(--chalk);
+}
+
+.hub-diagram__device strong {
+  font-size: 13px;
+}
+
+.hub-diagram__device > span {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+@media (min-width: 1024px) {
+  .hub-diagram {
+    flex: 1 1 520px;
+    min-width: 0;
+    margin: 0;
+    padding: 32px 28px;
+  }
+
+  .hub-diagram__top {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .hub-diagram__hub {
+    gap: 14px;
+    padding: 18px 22px;
+    border-radius: 16px;
+  }
+
+  .hub-diagram__server {
+    width: 36px;
+    height: 36px;
+  }
+
+  .hub-diagram__name {
+    font-size: 18px;
+  }
+
+  .hub-diagram__place {
+    font-size: 14px;
+  }
+
+  .hub-diagram__link {
+    align-self: auto;
+    width: 56px;
+    height: 0;
+    margin-right: 0;
+    border-left: 0;
+    border-top: 2px dotted var(--line-dashed);
+  }
+
+  .hub-diagram__cloud {
+    align-self: auto;
+    gap: 8px;
+    padding: 10px 14px;
+    border-radius: 14px;
+    font-size: 14px;
+    line-height: 1.3;
+  }
+
+  .hub-diagram__cloud-icon {
+    width: 22px;
+    height: 17px;
+  }
+
+  /* Lines and the Wi-Fi pill sit under the hub, left of centre */
+  .hub-diagram__line,
+  .hub-diagram__wifi {
+    margin-right: 178px;
+  }
+
+  .hub-diagram__line--top {
+    height: 26px;
+  }
+
+  .hub-diagram__line--bottom {
+    height: 20px;
+  }
+
+  .hub-diagram__wifi {
+    gap: 8px;
+    padding: 8px 16px;
+    font-size: 15px;
+  }
+
+  .hub-diagram__wifi-icon {
+    width: 18px;
+    height: 16px;
+  }
+
+  .hub-diagram__bracket {
+    height: 18px;
+    border-radius: 10px 10px 0 0;
+  }
+
+  .hub-diagram__devices {
+    gap: 14px;
+  }
+
+  .hub-diagram__device {
+    gap: 6px;
+    padding: 16px 8px;
+    border-radius: 14px;
+    background: var(--paper);
+  }
+
+  .hub-diagram__device svg {
+    width: 32px;
+    height: 32px;
+  }
+
+  .hub-diagram__device strong {
+    font-size: 16px;
+  }
+
+  .hub-diagram__device > span {
+    font-size: 14px;
+  }
+}
