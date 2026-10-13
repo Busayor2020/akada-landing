@@ -1,0 +1,99 @@
+.privacy-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+
+.privacy-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: var(--nav-height);
+}
+
+.privacy-header__back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 500;
+}
+
+.privacy {
+  max-width: calc(720px + 2 * var(--gutter));
+  padding-block: 40px var(--section-y);
+}
+
+.privacy__draft {
+  margin-bottom: 32px;
+  padding: 14px 16px;
+  border: 1px solid var(--signal);
+  border-left-width: 4px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  font-size: var(--fs-label);
+  color: var(--ink-soft);
+}
+
+.privacy__draft strong {
+  color: var(--ink);
+}
+
+.privacy__updated {
+  margin-top: 8px;
+  font-size: var(--fs-label);
+  color: var(--muted);
+}
+
+.privacy__intro {
+  margin-top: 20px;
+  color: var(--ink-soft);
+}
+
+.privacy section {
+  margin-top: 40px;
+  padding-top: 32px;
+  border-top: 1px solid var(--line);
+}
+
+.privacy h2 {
+  font-size: clamp(24px, 2.4vw, 30px);
+}
+
+.privacy section p,
+.privacy section ul {
+  margin-top: 14px;
+  color: var(--ink-soft);
+}
+
+.privacy ul {
+  padding-left: 1.25em;
+}
+
+.privacy li + li {
+  margin-top: 6px;
+}
+
+.privacy-footer {
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-label);
+  color: var(--muted);
+}
+
+.privacy-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-block: 16px;
+}
+
+.privacy-footer__inner a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--muted);
+}
