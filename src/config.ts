@@ -22,7 +22,6 @@ export const HARDWARE_SCOPE = '[CONFIRM HARDWARE SCOPE]'
 // Privacy policy (draft)
 export const PRIVACY_URL = '/privacy'
 export const COMPANY_NAME = '[COMPANY NAME]'
-export const PRIVACY_EMAIL = '[EMAIL ADDRESS]'
 
 // Environment
 export const FORM_ENDPOINT = import.meta.env.VITE_FORM_ENDPOINT?.trim() ?? ''
