@@ -1,0 +1,245 @@
+.pilot-card {
+  margin-top: 28px;
+  padding: 22px 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xl);
+  background: var(--surface);
+}
+
+.pilot-card__title {
+  margin-bottom: 16px;
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.pilot-form__fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.pilot-form__grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Fields */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.field__label {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.field__optional {
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.input {
+  width: 100%;
+  min-height: var(--control-height);
+  padding: 10px 14px;
+  border: 1.5px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 16px;
+}
+
+.input::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+.input:focus-visible {
+  border-color: var(--chalk);
+}
+
+.input[aria-invalid='true'] {
+  border-color: var(--error);
+}
+
+.input--textarea {
+  resize: vertical;
+}
+
+.input:disabled {
+  background: var(--paper);
+}
+
+.field__error {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--error);
+}
+
+/* Consent */
+.consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-height: 44px;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+
+.consent__box {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  margin: 1px 0 0;
+  accent-color: var(--chalk);
+  cursor: pointer;
+}
+
+.consent__box[aria-invalid='true'] {
+  outline: 2px solid var(--error);
+  outline-offset: 1px;
+}
+
+.consent__box:focus-visible {
+  outline: var(--focus-width) solid var(--focus-colour);
+  outline-offset: var(--focus-offset);
+}
+
+.consent__text label {
+  cursor: pointer;
+}
+
+/* Honeypot: off screen, out of the tab order */
+.pilot-form__trap {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+/* Send failure */
+.form-alert {
+  padding: 12px 14px;
+  border: 1px solid var(--error);
+  border-left-width: 4px;
+  border-radius: var(--radius-sm);
+  background: #fbefec;
+  color: var(--ink);
+  font-size: 15px;
+}
+
+.form-alert a {
+  font-weight: 700;
+}
+
+/* Actions */
+.pilot-form__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pilot-form__submit {
+  width: 100%;
+}
+
+.pilot-form__note {
+  font-size: 14px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.spinner {
+  width: 18px;
+  height: 18px;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Success */
+.pilot-success {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.pilot-success__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 16px;
+  border-radius: 50%;
+  background: var(--chalk-soft);
+  color: var(--chalk);
+}
+
+.pilot-success .pilot-card__title {
+  margin-bottom: 8px;
+}
+
+.pilot-success__text {
+  margin-bottom: 20px;
+  color: var(--ink-soft);
+}
+
+@media (min-width: 1024px) {
+  .pilot-card {
+    flex: 1 1 560px;
+    min-width: 0;
+    margin-top: 0;
+    padding: 36px;
+    border-radius: var(--radius-xl);
+    box-shadow: 0 16px 36px rgba(20, 33, 27, 0.06);
+  }
+
+  .pilot-card__title {
+    margin-bottom: 22px;
+    font-size: 28px;
+  }
+
+  .pilot-form__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px 20px;
+  }
+
+  .field--full {
+    grid-column: 1 / -1;
+  }
+
+  .consent {
+    font-size: 15px;
+  }
+
+  .pilot-form__actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .pilot-form__submit {
+    width: auto;
+  }
+
+  .pilot-form__note {
+    font-size: 15px;
+    text-align: left;
+  }
+}
